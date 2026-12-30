@@ -1,0 +1,201 @@
+\documentclass[
+10pt,
+aspectratio=169,
+]{beamer}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{graphicx}
+\usepackage{tikz}
+
+% Colonne X alignée à gauche sans césure abusive
+\newcolumntype{L}{>{\RaggedRight\arraybackslash}X}
+
+\title{État de l'art des ressourceries Tech}
+\subtitle{Environs de Cergy}
+\date[]{TD 1 Management durable des organisations}
+\author[Groupe ENSEA]{Ted KOYAZANDE, Talha FAYYAZ, Axel TAILLEPIERRE}
+
+\usetheme{ensea}  
+
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+% ===================================================================
+\section{1. Panorama territorial et chronologie}
+% ===================================================================
+
+\begin{frame}{Acteurs locaux et solidaires (1/2)}
+\framesubtitle{Cergy-Pontoise, Val-d'Oise et axe Paris}
+\scriptsize
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\textwidth}{>{\bfseries\RaggedRight}p{2.7cm} >{\RaggedRight}p{2.5cm} >{\RaggedRight}p{2.3cm} L}
+\toprule
+Structure & Zone & Création / État & Statut juridique \& Effectifs \\
+\midrule
+Emmaüs Cergy \& Le Maillon & Cergy (95) & Années 80–90 \par \textcolor{egreen}{\textbf{Actifs}} & Associations loi 1901 (IAE). Dizaines de salariés en insertion et bénévoles. \\
+\addlinespace
+Emmaüs Connect & Paris, Saint-Denis, Nanterre & 2013 \par \textcolor{egreen}{\textbf{En croissance}} & Association loi 1901. Plus de 100 salariés (national) et réseau bénévole. \\
+\addlinespace
+Repair Cafés locaux & Cergy, Pontoise, Vexin, Oise & 2013–2018 \par \textcolor{eorange}{\textbf{Intermittents}} & Collectifs ou associations loi 1901. 0 salarié (100\,\% bénévoles). \\
+\bottomrule
+\end{tabularx}
+\end{frame}
+
+\begin{frame}{Filières spécialisées et fermetures (2/2)}
+\framesubtitle{Île-de-France, Oise et axe Seine vers la Normandie}
+\scriptsize
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\textwidth}{>{\bfseries\RaggedRight}p{2.7cm} >{\RaggedRight}p{2.5cm} >{\RaggedRight}p{2.3cm} L}
+\toprule
+Structure & Zone & Création / État & Statut juridique \& Effectifs \\
+\midrule
+Les Ateliers du Bocage / Envie & Trappes (78), Yvelines & 1984 / 1992 (IT : 2003) \par \textcolor{egreen}{\textbf{Solides}} & SCIC, Entreprises d'Insertion (EI) et Adaptées (EA). Centaines de salariés. \\
+\addlinespace
+AfB France & Île-de-France, Caen, Rouen & 2012 (France) \par \textcolor{egreen}{\textbf{Actif}} & SAS à statut Entreprise Adaptée (EA). Environ 150 salariés. \\
+\addlinespace
+Micro-recycleries IT locales & Oise, Vallée de la Seine & 2018–2022 \par \textcolor{ered}{\textbf{Fermées (2022–25)}} & Associations loi 1901. 0 à 2 salariés ; fermées par manque de volume et d'agréments. \\
+\bottomrule
+\end{tabularx}
+\end{frame}
+
+% ===================================================================
+\section{2. Prestations et modèles techniques}
+% ===================================================================
+
+\begin{frame}{Traitement du matériel selon les structures}
+\framesubtitle{Quatre niveaux techniques, du tri basique au reconditionnement industriel}
+\begin{columns}[t]\small
+  \begin{column}{.48\textwidth}
+    \textbf{\textcolor{eblue}{1. Collecte généraliste et tri (Emmaüs Cergy, Le Maillon)}}
+    \begin{itemize}
+      \item \textbf{Prestation :} Récupération tout-venant (caissons de la déchèterie des Linandes, dons).
+      \item \textbf{Technique :} Pas d'atelier IT dédié. Test électrique simple, revente en l'état ou transfert aux éco-organismes.
+      \item \textbf{Offre :} Petit électroménager, câbles et écrans basiques à bas prix.
+    \end{itemize}
+    \vspace{0.3cm}
+    \textbf{\textcolor{eblue}{2. Auto-réparation assistée (Repair Cafés)}}
+    \begin{itemize}
+      \item \textbf{Prestation :} Diagnostic et réparation avec le propriétaire lors d'ateliers ponctuels.
+      \item \textbf{Technique :} Outillage léger, aucun stock de pièces détachées et pas de revente.
+    \end{itemize}
+  \end{column}
+  \begin{column}{.48\textwidth}
+    \textbf{\textcolor{egreen}{3. Reconditionnement B2B/Solidaire (Emmaüs Connect, Ateliers du Bocage)}}
+    \begin{itemize}
+      \item \textbf{Prestation :} Collecte de flottes d'entreprises, effacement certifié des données et réinstallation d'OS.
+      \item \textbf{Technique :} Ateliers dédiés et récupération de pièces sur les machines hors service.
+      \item \textbf{Offre :} PC et smartphones garantis pour les publics précaires ou les particuliers.
+    \end{itemize}
+    \vspace{0.3cm}
+    \textbf{\textcolor{egreen}{4. Filière industrielle adaptée (AfB, Envie)}}
+    \begin{itemize}
+      \item \textbf{Prestation :} Reprise de parcs IT ou électroménager, démantèlement et recyclage matière.
+      \item \textbf{Offre :} Revente B2B/B2C avec garantie 12 mois et prestations RSE.
+    \end{itemize}
+  \end{column}
+\end{columns}
+\end{frame}
+
+% ===================================================================
+\section{3. Facteurs de viabilité économique}
+% ===================================================================
+
+\begin{frame}{Ce qui permet de tenir et ce qui fait couler les structures}
+\begin{columns}[t]\small
+  \begin{column}{.48\textwidth}
+    \textbf{\textcolor{egreen}{Facteurs de survie}}
+    \begin{itemize}
+      \item \textbf{Sourcing B2B homogène :} Récupérer des lots de 50 PC identiques en entreprise (parc Saint-Christophe, La Défense) réduit le temps de diagnostic.
+      \item \textbf{Revenus hybrides :} Compléter la vente par des subventions d'insertion (IAE/EA) et des prestations B2B facturées (effacement RGPD).
+      \item \textbf{Agréments DEEE :} Signer une convention avec \textit{Ecosystem} ou \textit{Ecologic} pour récupérer légalement les flux.
+    \end{itemize}
+  \end{column}
+  \begin{column}{.48\textwidth}
+    \textbf{\textcolor{ered}{Causes d'échec}}
+    \begin{itemize}
+      \item \textbf{Coût de la main-d'œuvre :} 3 heures de technicien qualifié ($\sim 65\,\text{€}$ chargés) sur un PC revendu $150\,\text{€}$ génèrent une perte avant même de payer le local.
+      \item \textbf{Dons des particuliers :} 80\,\% des appareils donnés sont hétérogènes et irréparables (les modèles fonctionnels sont revendus sur Leboncoin).
+      \item \textbf{Verrous matériels :} RAM soudée, batteries collées et absence de schémas électroniques.
+      \item \textbf{Concurrence en ligne :} Impossible d'aligner les prix et garanties sur Back Market sans main-d'œuvre subventionnée ou bénévole. Concurrence également de la FNAC qui propose du reconditionné.
+    \end{itemize}
+  \end{column}
+\end{columns}
+\end{frame}
+
+% ===================================================================
+\section{4. Positionnement du projet ENSEA}
+% ===================================================================
+
+\begin{frame}{Positionnement cible pour notre ressourcerie}
+\framesubtitle{Éviter le modèle généraliste non rentable}
+\begin{block}{Positionnement technique (Électronique \& Systèmes embarqués)}
+Viser la réparation technique avancée à coûts fixes réduits (locaux du campus et bénévolat étudiant) plutôt que le volume de vente généraliste.
+\end{block}
+\vspace{0.2cm}
+\begin{itemize}
+  \item \textbf{Sourcing ciblé :} Parc informatique et matériel de laboratoire de l'ENSEA, de CY Cergy Paris Université et des entreprises voisines (Cergy-Pontoise).
+  \item \textbf{Prestations :} Diagnostic électronique avancé, réparation au composant (micro-soudure, alimentation) et reconditionnement à prix coûtant pour les étudiants.
+  \item \textbf{Stock de pièces :} Récupération de composants (dalles, RAM, alimentations, capteurs) pour l'atelier et les projets étudiants.
+\end{itemize}
+\end{frame}
+
+% ===================================================================
+\section{5. Analyse PESTEL du projet}
+% ===================================================================
+
+\begin{frame}{Analyse PESTEL : environnement externe à Cergy}
+\framesubtitle{Facteurs macro-environnementaux influençant une ressourcerie tech}
+\begin{columns}[c]
+  \begin{column}{.36\textwidth}
+    \centering
+    % Renommer l'image en pestel.jpeg dans votre projet Overleaf/LaTeX
+    \includegraphics[width=\textwidth, keepaspectratio]{pestel.jpeg}
+  \end{column}
+  \begin{column}{.62\textwidth}
+    \scriptsize
+    \begin{itemize}
+      \setlength\itemsep{0.4em}
+      \item \textbf{Politique :} Soutien public au réemploi solidaire (subventions Région Île-de-France, Agglomération de Cergy-Pontoise, contrats aidés IAE).
+      \item \textbf{Économique :} Coût élevé de la main-d'œuvre qualifiée en France face aux prix bas des plateformes industrielles (Back Market, FNAC).
+      \item \textbf{Socio-culturel :} Forte demande étudiante à Cergy pour du matériel abordable et sensibilisation croissante à la sobriété numérique.
+      \item \textbf{Technologique :} Obsolescence matérielle (composants soudés/collés) et fin de support logiciel (ex. Windows 10) rendant des PC fonctionnels obsolètes.
+      \item \textbf{Écologique :} Explosion des DEEE (62 Mt/an dans le monde, seulement 22,3\,\% recyclés officiellement) et urgence de limiter l'extraction minière.
+      \item \textbf{Légal :} Loi AGEC (indice de réparabilité), verrou des agréments éco-organismes (\textit{Ecosystem}, \textit{Ecologic}), RGPD (effacement des données) et garantie légale de conformité.
+    \end{itemize}
+  \end{column}
+\end{columns}
+\end{frame}
+
+% ===================================================================
+\section{Sources et ressources consultées}
+% ===================================================================
+
+\begin{frame}{Sources et références documentaires}
+\scriptsize
+\begin{itemize}
+  \item \textbf{Annuaires et données territoriales (Cergy / Val-d'Oise) :}
+  \begin{itemize}
+    \scriptsize
+    \item Annuaire des ressourceries — \textit{Ressourcerie et recyclerie à Cergy} (\texttt{annuaire-ressourceries.fr}) : recensement d'Emmaüs Cergy, Le Maillon et des Repair Cafés locaux.
+    \item Ressourcerie à proximité — \textit{Les 33 ressourceries du Val-d'Oise} (\texttt{ressourcerie-a-proximite.fr}).
+    \item Mairie de Vauréal — \textit{Le réemploi dans les déchèteries de Cergy-Pontoise} (\texttt{vaureal.fr}) : fonctionnement des caissons de réemploi (déchèterie des Linandes).
+  \end{itemize}
+  \item \textbf{Acteurs de référence de l'ESS et du reconditionnement :}
+  \begin{itemize}
+    \scriptsize
+    \item Les Ateliers du Bocage — \textit{Notre coopérative} (\texttt{ateliers-du-bocage.fr}) et fiche \textit{Le Marché de l'Inclusion} (\texttt{inclusion.gouv.fr}) : statuts SCIC/EI/EA, effectifs et partenariats \textit{Ecosystem} / \textit{Solidatech}.
+    \item Emmaüs Connect (\texttt{emmaus-connect.org}) et AfB France (\texttt{afbshop.fr}) : modèles économiques B2B/B2C d'insertion et d'entreprise adaptée.
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\end{document}
